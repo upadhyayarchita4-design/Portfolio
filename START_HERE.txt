@@ -1,0 +1,13 @@
+ARCHITA PORTFOLIO — START HERE
+
+1. Extract this ZIP.
+2. Open the extracted Archita_Portfolio folder in VS Code.
+3. Open index.html.
+4. Right-click index.html -> Open with Live Server (if installed).
+
+The new version has:
+- a completely different dark/neon theme
+- a dynamic sticky header
+- scroll progress
+- social-media handling services
+- video editing, Illustrator and Figma work
